@@ -1,0 +1,284 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!--Список лекарственных средств-->
+<medicines>
+    <medicine id="1">
+        <n>Аспирин</n>
+        <type>Анальгетик</type>
+        <price>50.0</price>
+        <composition>Ацетилсалициловая кислота 500 мг</composition>
+        <contraindications>Язва желудка, аллергия на салицилаты</contraindications>
+    </medicine>
+    <medicine id="2">
+        <n>Амоксициллин</n>
+        <type>Антибиотик</type>
+        <price>150.0</price>
+        <composition>Амоксициллин 500 мг</composition>
+        <contraindications>Аллергия на пенициллин, почечная недостаточность</contraindications>
+    </medicine>
+    <medicine id="3">
+        <n>Витамин C</n>
+        <type>Витамин</type>
+        <price>80.0</price>
+        <composition>Аскорбиновая кислота 500 мг</composition>
+        <contraindications>Гипероксалурия, почечнокаменная болезнь</contraindications>
+    </medicine>
+    <medicine id="4">
+        <n>Ибупрофен</n>
+        <type>Противовоспалительное</type>
+        <price>120.0</price>
+        <composition>Ибупрофен 400 мг</composition>
+        <contraindications>Язва желудка, сердечная недостаточность</contraindications>
+    </medicine>
+    <medicine id="5">
+        <n>Парацетамол</n>
+        <type>Анальгетик</type>
+        <price>40.0</price>
+        <composition>Парацетамол 500 мг</composition>
+        <contraindications>Тяжёлая почечная недостаточность, алкоголизм</contraindications>
+    </medicine>
+    <medicine id="6">
+        <n>Лоратадин</n>
+        <type>Антигистаминное</type>
+        <price>200.0</price>
+        <composition>Лоратадин 10 мг</composition>
+        <contraindications>Беременность, возраст до 2 лет</contraindications>
+    </medicine>
+    <medicine id="7">
+        <n>Омепразол</n>
+        <type>Гастроэнтерологическое</type>
+        <price>180.0</price>
+        <composition>Омепразол 20 мг</composition>
+        <contraindications>Гиперчувствительность к компонентам</contraindications>
+    </medicine>
+    <medicine id="8">
+        <n>Метформин</n>
+        <type>Гипогликемическое</type>
+        <price>250.0</price>
+        <composition>Метформин 500 мг</composition>
+        <contraindications>Почечная недостаточность, диабетический кетоацидоз</contraindications>
+    </medicine>
+    <medicine id="9">
+        <n>Нурофен</n>
+        <type>Противовоспалительное</type>
+        <price>300.0</price>
+        <composition>Ибупрофен 200 мг</composition>
+        <contraindications>Язва желудка, бронхиальная астма</contraindications>
+    </medicine>
+    <medicine id="10">
+        <n>Валериана</n>
+        <type>Седативное</type>
+        <price>60.0</price>
+        <composition>Экстракт валерианы 20 мг</composition>
+        <contraindications>Гиперчувствительность, возраст до 3 лет</contraindications>
+    </medicine>
+    <medicine id="11">
+        <n>Аспирин</n>
+        <type>Анальгетик</type>
+        <price>50.0</price>
+        <composition>Ацетилсалициловая кислота 500 мг</composition>
+        <contraindications>Язва желудка, аллергия на салицилаты</contraindications>
+    </medicine>
+    <medicine id="12">
+        <n>Амоксициллин</n>
+        <type>Антибиотик</type>
+        <price>150.0</price>
+        <composition>Амоксициллин 500 мг</composition>
+        <contraindications>Аллергия на пенициллин, почечная недостаточность</contraindications>
+    </medicine>
+    <medicine id="13">
+        <n>Витамин C</n>
+        <type>Витамин</type>
+        <price>80.0</price>
+        <composition>Аскорбиновая кислота 500 мг</composition>
+        <contraindications>Гипероксалурия, почечнокаменная болезнь</contraindications>
+    </medicine>
+    <medicine id="14">
+        <n>Ибупрофен</n>
+        <type>Противовоспалительное</type>
+        <price>120.0</price>
+        <composition>Ибупрофен 400 мг</composition>
+        <contraindications>Язва желудка, сердечная недостаточность</contraindications>
+    </medicine>
+    <medicine id="15">
+        <n>Парацетамол</n>
+        <type>Анальгетик</type>
+        <price>40.0</price>
+        <composition>Парацетамол 500 мг</composition>
+        <contraindications>Тяжёлая почечная недостаточность, алкоголизм</contraindications>
+    </medicine>
+    <medicine id="16">
+        <n>Лоратадин</n>
+        <type>Антигистаминное</type>
+        <price>200.0</price>
+        <composition>Лоратадин 10 мг</composition>
+        <contraindications>Беременность, возраст до 2 лет</contraindications>
+    </medicine>
+    <medicine id="17">
+        <n>Омепразол</n>
+        <type>Гастроэнтерологическое</type>
+        <price>180.0</price>
+        <composition>Омепразол 20 мг</composition>
+        <contraindications>Гиперчувствительность к компонентам</contraindications>
+    </medicine>
+    <medicine id="18">
+        <n>Метформин</n>
+        <type>Гипогликемическое</type>
+        <price>250.0</price>
+        <composition>Метформин 500 мг</composition>
+        <contraindications>Почечная недостаточность, диабетический кетоацидоз</contraindications>
+    </medicine>
+    <medicine id="19">
+        <n>Нурофен</n>
+        <type>Противовоспалительное</type>
+        <price>300.0</price>
+        <composition>Ибупрофен 200 мг</composition>
+        <contraindications>Язва желудка, бронхиальная астма</contraindications>
+    </medicine>
+    <medicine id="20">
+        <n>Валериана</n>
+        <type>Седативное</type>
+        <price>60.0</price>
+        <composition>Экстракт валерианы 20 мг</composition>
+        <contraindications>Гиперчувствительность, возраст до 3 лет</contraindications>
+    </medicine>
+    <medicine id="21">
+        <n>Аспирин</n>
+        <type>Анальгетик</type>
+        <price>50.0</price>
+        <composition>Ацетилсалициловая кислота 500 мг</composition>
+        <contraindications>Язва желудка, аллергия на салицилаты</contraindications>
+    </medicine>
+    <medicine id="22">
+        <n>Амоксициллин</n>
+        <type>Антибиотик</type>
+        <price>150.0</price>
+        <composition>Амоксициллин 500 мг</composition>
+        <contraindications>Аллергия на пенициллин, почечная недостаточность</contraindications>
+    </medicine>
+    <medicine id="23">
+        <n>Витамин C</n>
+        <type>Витамин</type>
+        <price>80.0</price>
+        <composition>Аскорбиновая кислота 500 мг</composition>
+        <contraindications>Гипероксалурия, почечнокаменная болезнь</contraindications>
+    </medicine>
+    <medicine id="24">
+        <n>Ибупрофен</n>
+        <type>Противовоспалительное</type>
+        <price>120.0</price>
+        <composition>Ибупрофен 400 мг</composition>
+        <contraindications>Язва желудка, сердечная недостаточность</contraindications>
+    </medicine>
+    <medicine id="25">
+        <n>Парацетамол</n>
+        <type>Анальгетик</type>
+        <price>40.0</price>
+        <composition>Парацетамол 500 мг</composition>
+        <contraindications>Тяжёлая почечная недостаточность, алкоголизм</contraindications>
+    </medicine>
+    <medicine id="26">
+        <n>Лоратадин</n>
+        <type>Антигистаминное</type>
+        <price>200.0</price>
+        <composition>Лоратадин 10 мг</composition>
+        <contraindications>Беременность, возраст до 2 лет</contraindications>
+    </medicine>
+    <medicine id="27">
+        <n>Омепразол</n>
+        <type>Гастроэнтерологическое</type>
+        <price>180.0</price>
+        <composition>Омепразол 20 мг</composition>
+        <contraindications>Гиперчувствительность к компонентам</contraindications>
+    </medicine>
+    <medicine id="28">
+        <n>Метформин</n>
+        <type>Гипогликемическое</type>
+        <price>250.0</price>
+        <composition>Метформин 500 мг</composition>
+        <contraindications>Почечная недостаточность, диабетический кетоацидоз</contraindications>
+    </medicine>
+    <medicine id="29">
+        <n>Нурофен</n>
+        <type>Противовоспалительное</type>
+        <price>300.0</price>
+        <composition>Ибупрофен 200 мг</composition>
+        <contraindications>Язва желудка, бронхиальная астма</contraindications>
+    </medicine>
+    <medicine id="30">
+        <n>Валериана</n>
+        <type>Седативное</type>
+        <price>60.0</price>
+        <composition>Экстракт валерианы 20 мг</composition>
+        <contraindications>Гиперчувствительность, возраст до 3 лет</contraindications>
+    </medicine>
+    <medicine id="31">
+        <n>Аспирин</n>
+        <type>Анальгетик</type>
+        <price>50.0</price>
+        <composition>Ацетилсалициловая кислота 500 мг</composition>
+        <contraindications>Язва желудка, аллергия на салицилаты</contraindications>
+    </medicine>
+    <medicine id="32">
+        <n>Амоксициллин</n>
+        <type>Антибиотик</type>
+        <price>150.0</price>
+        <composition>Амоксициллин 500 мг</composition>
+        <contraindications>Аллергия на пенициллин, почечная недостаточность</contraindications>
+    </medicine>
+    <medicine id="33">
+        <n>Витамин C</n>
+        <type>Витамин</type>
+        <price>80.0</price>
+        <composition>Аскорбиновая кислота 500 мг</composition>
+        <contraindications>Гипероксалурия, почечнокаменная болезнь</contraindications>
+    </medicine>
+    <medicine id="34">
+        <n>Ибупрофен</n>
+        <type>Противовоспалительное</type>
+        <price>120.0</price>
+        <composition>Ибупрофен 400 мг</composition>
+        <contraindications>Язва желудка, сердечная недостаточность</contraindications>
+    </medicine>
+    <medicine id="35">
+        <n>Парацетамол</n>
+        <type>Анальгетик</type>
+        <price>40.0</price>
+        <composition>Парацетамол 500 мг</composition>
+        <contraindications>Тяжёлая почечная недостаточность, алкоголизм</contraindications>
+    </medicine>
+    <medicine id="36">
+        <n>Лоратадин</n>
+        <type>Антигистаминное</type>
+        <price>200.0</price>
+        <composition>Лоратадин 10 мг</composition>
+        <contraindications>Беременность, возраст до 2 лет</contraindications>
+    </medicine>
+    <medicine id="37">
+        <n>Омепразол</n>
+        <type>Гастроэнтерологическое</type>
+        <price>180.0</price>
+        <composition>Омепразол 20 мг</composition>
+        <contraindications>Гиперчувствительность к компонентам</contraindications>
+    </medicine>
+    <medicine id="38">
+        <n>Метформин</n>
+        <type>Гипогликемическое</type>
+        <price>250.0</price>
+        <composition>Метформин 500 мг</composition>
+        <contraindications>Почечная недостаточность, диабетический кетоацидоз</contraindications>
+    </medicine>
+    <medicine id="39">
+        <n>Нурофен</n>
+        <type>Противовоспалительное</type>
+        <price>300.0</price>
+        <composition>Ибупрофен 200 мг</composition>
+        <contraindications>Язва желудка, бронхиальная астма</contraindications>
+    </medicine>
+    <medicine id="40">
+        <n>Валериана</n>
+        <type>Седативное</type>
+        <price>60.0</price>
+        <composition>Экстракт валерианы 20 мг</composition>
+        <contraindications>Гиперчувствительность, возраст до 3 лет</contraindications>
+    </medicine>
+</medicines>
